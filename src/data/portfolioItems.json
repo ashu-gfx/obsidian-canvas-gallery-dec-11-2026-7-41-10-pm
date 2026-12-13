@@ -1,0 +1,749 @@
+[
+  {
+    "id": "aura-pay",
+    "slug": "aura-pay-app",
+    "category": "projects",
+    "title": "Aura Pay App",
+    "company": "Freelance / Fintech Startup",
+    "tags": [
+      "FINTECH",
+      "PRODUCT DESIGN",
+      "MOBILE"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780044018/Frame_15_xom0tf.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780040595/MyVideo12-ezgif.com-video-to-gif-converter_pamg9f.gif",
+    "websiteUrl": "https://dribbble.com/shots/27360533-Aurapay-Banking-Payments-App-UI-UX-Design",
+    "ctaText": "Dribbble",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "data-blitz",
+    "slug": "data-blitz",
+    "category": "projects",
+    "title": "DataBlitz e-Commerce & Fulfillment Ecosystem",
+    "company": "Techinfini Solutions",
+    "tags": [
+      "E-COMMERCE",
+      "GAMING",
+      "PRODUCT DESIGN",
+      "MOBILE"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1788434264/div.w-full_9_vopskr.png",
+    "websiteUrl": "https://ecommerce.datablitz.com.ph/",
+    "ctaText": "Visit Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "pack-to-the-future",
+    "slug": "pack-to-the-future",
+    "category": "projects",
+    "title": "Pack to the Future",
+    "company": "Techinfini Solutions",
+    "tags": [
+      "B2B SAAS",
+      "SHOPIFY POLARIS",
+      "PRODUCT DESIGN",
+      "E-COMMERCE"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1788522741/div.w-full_10_u2vz8m.png",
+    "websiteUrl": "https://packtothefuture.com/",
+    "ctaText": "Visit Brand Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "socinator",
+    "slug": "socinator-portal",
+    "category": "projects",
+    "title": "SOCINATOR — DESIGNING A MULTI-CHANNEL SOCIAL AUTOMATION HUB FOR ENTERPRISE E-COMMERCE",
+    "company": "Globussoft Technologies",
+    "tags": [
+      "B2B SAAS",
+      "PRODUCT DESIGN",
+      "DESKTOP WEB"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1788522874/div.w-full_11_jdd0jt.png",
+    "websiteUrl": "https://socinator.com/",
+    "ctaText": "Visit Brand Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "vinyasa-yoga",
+    "slug": "vinyasa-yoga-app",
+    "category": "projects",
+    "title": "VINYASA — Balancing Movement and Management",
+    "company": "Techinfini Solutions ( In-house)",
+    "tags": [
+      "HEALTH & FITNESS",
+      "PRODUCT DESIGN",
+      "MOBILE"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1788523007/div.w-full_13_quyct2.png",
+    "websiteUrl": "https://play.google.com/store/apps/details?id=com.ranjan_patidar123.Vinyasa_App",
+    "ctaText": "Live Now | Visit Playstore",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "travelsin",
+    "slug": "travelsin-app",
+    "category": "projects",
+    "title": "Travelsin App",
+    "company": "GlobusSoft Technologies",
+    "tags": [
+      "EDTECH",
+      "TRAVEL",
+      "MOBILE"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780044753/30_sk6k5m.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780050674/MyVideo17-ezgif.com-video-to-gif-converter_iuyst4.gif",
+    "websiteUrl": "https://dribbble.com/shots/27360612-Travelsin-Travel-Planning-Mobile-App-UX-UI-Design",
+    "ctaText": "Dribbble",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "mybyk-ecosystem",
+    "slug": "your-bike-app",
+    "category": "projects",
+    "title": "Your Bikes (MYBYK Redesign)",
+    "company": "Techinfini Solutions",
+    "tags": [
+      "UI/UX DESIGN",
+      "MOBILE APPLICATION",
+      "MICRO-MOBILITY",
+      "PREDICTIVE AI INTEGRATION"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1788523736/div.w-full_15_ceklql.png",
+    "ctaText": "Visit Live Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "hari-cool",
+    "slug": "hari-cool-concept-design",
+    "category": "projects",
+    "title": "Hari Cool | Modern Juice Website",
+    "company": "Organic Wellness Brand",
+    "tags": [
+      "UI/UX DESIGN",
+      "CONCEPT ART DIRECTION",
+      "E-COMMERCE STRATEGY"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780044202/Frame_7099_sjj5rr.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780056385/AdobeExpress-MyVideo13-ezgif.com-optimize_2_s8btnk.gif",
+    "websiteUrl": "https://dribbble.com/shots/27360592-Hari-Cool-Modern-Juice-website-UI-UX-Concept-Design",
+    "ctaText": "Dribbble Project",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "kroma-design-studio",
+    "slug": "kroma-design-studio",
+    "category": "projects",
+    "title": "Kroma Design Studio - Modern Agency Website Design | Minimals",
+    "company": "Digital Design & Creative Agency",
+    "tags": [
+      "UI/UX DESIGN",
+      "AGENCY PORTFOLIO",
+      "BRANDING & TYPOGRAPHY"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1789418534/c9e0ab2b2f53fb6e43cefdf83e40b2a3_xdbnev.png",
+    "websiteUrl": "https://dribbble.com/shots/27714608-Kroma-Design-Studio-Modern-Agency-Website-Design-Minimals",
+    "ctaText": "View Studio Concept",
+    "badgeText": "Minimals Studio Web Concept"
+  },
+  {
+    "id": "nc-interior-design-studio",
+    "slug": "nc-interior-design-studio",
+    "category": "projects",
+    "title": "NC Interior Design Studio - Modern Agency Website | Minimals",
+    "company": "Luxury Interior & Furniture Design Brand",
+    "tags": [
+      "UI/UX DESIGN",
+      "INTERIOR ARCHITECTURE",
+      "MINIMALIST DESIGN"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1789418533/c3fc1f893a12a653cfc655a09e38eb17_cbnl6i.png",
+    "websiteUrl": "https://dribbble.com/shots/27714645-NC-Interior-Design-Studio-Modern-Agency-Website-Minimals",
+    "ctaText": "View Studio Concept",
+    "badgeText": "Minimals Studio Web Concept"
+  },
+  {
+    "id": "archstudio-modern-interior-architectural-studio",
+    "slug": "archstudio-modern-interior-architectural-studio",
+    "category": "projects",
+    "title": "ArchStudio – Modern Interior & Architectural Studio Web Concept",
+    "company": "Architectural & Interior Design Studio",
+    "tags": [
+      "UI/UX DESIGN",
+      "MINIMALIST ARCHITECTURE",
+      "LUXURY INTERIORS"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1789418535/e55ef8ccb8213cb96b9d907249e656ff_vozvhp.png",
+    "websiteUrl": "https://dribbble.com/shots/27727216-ArchStudio-Modern-Interior-Architectural-Studio-Web-Concept",
+    "ctaText": "View Studio Concept",
+    "badgeText": "ArchStudio Web Concept"
+  },
+  {
+    "id": "sales-tracker-logo-brand-identity-design",
+    "slug": "sales-tracker-logo-brand-identity-design",
+    "category": "projects",
+    "title": "Sales Tracker – Logo & Brand Identity Design Concept",
+    "company": "SaaS & Analytics Brand Identity",
+    "tags": [
+      "LOGO DESIGN",
+      "BRAND IDENTITY",
+      "SaaS BRANDING"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1790079329/Group_357_o71cx1.png",
+    "websiteUrl": "https://dribbble.com/shots/27736378-Sales-Tracker-logo-Brand-Identity-Design",
+    "ctaText": "View Brand Concept",
+    "badgeText": "Sales Tracker Branding"
+  },
+  {
+    "id": "havenhorizon-real-estate-website-ui-ux-design",
+    "slug": "havenhorizon-real-estate-website-ui-ux-design",
+    "category": "projects",
+    "title": "HavenHorizon – Real Estate Website UI/UX Design Concept",
+    "company": "Real Estate & Property Tech Platform",
+    "tags": [
+      "UI/UX DESIGN",
+      "REAL ESTATE PLATFORM",
+      "PROPERTY DISCOVERY"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1790079054/Group_98_1_kzlfit.png",
+    "websiteUrl": "https://dribbble.com/shots/27736345-HavenHorizon-Real-Estate-website-UI-UX-Design",
+    "ctaText": "View Platform Concept",
+    "badgeText": "HavenHorizon Web Concept"
+  },
+  {
+    "id": "it-parts-logo-brand-identity-design",
+    "slug": "it-parts-logo-brand-identity-design",
+    "category": "projects",
+    "title": "IT Parts – Hardware & Tech Components Logo & Brand Identity",
+    "company": "Hardware & IT Components Supplier",
+    "tags": [
+      "LOGO DESIGN",
+      "BRAND IDENTITY",
+      "HARDWARE & TECH"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1790079053/Group_354_1_cyc0uf.png",
+    "websiteUrl": "https://dribbble.com/shots/27736357-IT-Parts-logo-brand-identity-design",
+    "ctaText": "View Identity Concept",
+    "badgeText": "IT Parts Branding"
+  },
+  {
+    "id": "barkoti-travels-ecosystem",
+    "slug": "barkoti-travels-identity-system",
+    "category": "projects",
+    "title": "Barkoti Travels Visual Identity & Branding Design",
+    "company": "Barkoti Travels",
+    "tags": [
+      "VISUAL IDENTITY",
+      "BRAND ARCHITECTURE",
+      "RESPONSIVE DESIGN SYSTEM"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767515018/p11_s1njsw.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780041135/MyVideo7-ezgif.com-video-to-gif-converter_dicpo2.gif",
+    "websiteUrl": "https://www.behance.net/gallery/152952073/Travels-logo-Branding-Design",
+    "ctaText": "Behance Project",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "apple-fixpros",
+    "slug": "apple-fixpros",
+    "category": "projects",
+    "title": "AppleFixpros B2B Platform",
+    "company": "Techinfini Solutions",
+    "tags": [
+      "E-COMMERCE",
+      "B2B PLATFORM",
+      "PRODUCT DESIGN",
+      "WEB"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1788523630/div.w-full_14_aqa46s.png",
+    "websiteUrl": "https://www.applefixpros.com/",
+    "ctaText": "Visit Brand Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "be-tech-secure-cybersecurity-platform",
+    "slug": "be-tech-secure",
+    "category": "projects",
+    "title": "Be Tech Secure B2B Agency Platform",
+    "company": "Techinfini Solutions",
+    "tags": [
+      "CYBERSECURITY ARCHITECTURE",
+      "SME SECURITY DEMOCRATIZATION",
+      "SUBSCRIPTION SAAS UX",
+      "AI AUTOMATION INTEGRATION"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1788523980/div.w-full_16_gkutdo.png",
+    "websiteUrl": "https://betechsecure.co.uk/",
+    "ctaText": "Visit Brand Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "giltjwel",
+    "slug": "giltjwel-store",
+    "category": "projects",
+    "title": "Giltjwel Luxury Store",
+    "company": "Personal / Portfolio Project",
+    "tags": [
+      "SAAS",
+      "E-COMMERCE",
+      "3D DESIGN"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780045324/Frame_7_1_pi3dr5.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780047100/MyVideo15-ezgif.com-video-to-gif-converter_uwr3t1.gif",
+    "websiteUrl": "https://dribbble.com/shots/27360635-GILTJWEL-An-Online-Jewelry-Store-UI-UX-Website-Design",
+    "ctaText": "Dribbble Project",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "email-designs",
+    "slug": "email-designs-page",
+    "category": "projects",
+    "title": "Seasonal Marketing | Email UI & Campaign Design",
+    "company": "E-Commerce & Digital Marketing",
+    "tags": [
+      "EMAIL UI/UX",
+      "CAMPAIGN DESIGN",
+      "E-COMMERCE CONVERSION"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1789055010/Frame_3_3_krnvot.png",
+    "websiteUrl": "https://www.figma.com/design/tIKJfTzvEjicyO6DKSLtU5/Email-templates-filter-2?node-id=0-1&p=f&t=roqR41L7BIdzkHi0-0",
+    "ctaText": "Visit Designs",
+    "badgeText": "High-Converting Campaign Design"
+  },
+  {
+    "id": "food-delivery-app-design",
+    "slug": "food-delivery-app-ui-ux-design",
+    "category": "sideQuests",
+    "title": "Food Delivery App UI/UX Design",
+    "company": "Personal Project",
+    "tags": [
+      "UI/UX",
+      "APP DESIGN",
+      "GRAPHIC DESIGN",
+      "FIGMA"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767292184/p6_ktc82x.png",
+    "videoUrl": "https://res.cloudinary.com/dumon96kf/video/upload/v1767291675/food_app_UI_byixyk.mp4",
+    "websiteUrl": "https://www.behance.net/gallery/150570043/FOOD-DELIVERY-APP-UIUX-DESIGN",
+    "ctaText": "Behance Project",
+    "badgeText": "UI/UX Case Study"
+  },
+  {
+    "id": "3d-bottle-product-animation",
+    "slug": "3d-bottle-product-animation-commercial",
+    "category": "sideQuests",
+    "title": "3D Bottle Product Animation Commercial",
+    "company": "Personal Project",
+    "tags": [
+      "3D MODELING",
+      "ANIMATION",
+      "PRODUCT PHOTOGRAPHY",
+      "BLENDER 3D"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767292187/p2_adncpq.png",
+    "videoUrl": "https://res.cloudinary.com/dumon96kf/video/upload/v1767291704/p2_wrli6k.mp4",
+    "websiteUrl": "https://www.behance.net/gallery/174866289/3D-Bottle-Product-Animation-Commercial-Blender-3D",
+    "ctaText": "Behance project",
+    "badgeText": "Product Animation | Blender 3D"
+  },
+  {
+    "id": "image-trail-hover",
+    "slug": "image-trail-hover-effect",
+    "category": "sideQuests",
+    "title": "Image Trail Hover Effect",
+    "company": "Interactive Design Studio",
+    "tags": [
+      "JAVASCRIPT",
+      "INTERACTION DESIGN",
+      "ANIMATION"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767860102/image_trail_gtxwju.png",
+    "websiteUrl": "https://ashu-gfx.github.io/Imagetrail-popin-hovereffect-following-mouse/",
+    "ctaText": "Visit Live Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "image-tilt-effect",
+    "slug": "image-tilt-effect",
+    "category": "sideQuests",
+    "title": "Image Tilt Effect Portfolio",
+    "company": "Content Creation Studio",
+    "tags": [
+      "FRONT-END DEVELOPMENT",
+      "INTERACTION DESIGN",
+      "UI/UX"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767860337/image-tilt_huymho.png",
+    "websiteUrl": "https://ashu-gfx.github.io/image-tilt-effect/",
+    "ctaText": "Visit Live Website",
+    "badgeText": "Awwwards Level Web Development"
+  },
+  {
+    "id": "social-media-banner-gadgets",
+    "slug": "social-media-banner-gadgets",
+    "category": "sideQuests",
+    "title": "Social Media Banner (Gadgets Social Ads)",
+    "company": "Ashutosh Gupta Portfolio",
+    "tags": [
+      "ADVERTISING",
+      "BANNER",
+      "FIGMA",
+      "PRODUCT DESIGN",
+      "SOCIAL MEDIA"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767295887/Group_28_mwhp4w.png",
+    "websiteUrl": "https://www.behance.net/gallery/169082269/SOCIAL-MEDIA-BANNER-%28GADGETS-SOCIAL-ADS%29",
+    "ctaText": "Behance Project",
+    "badgeText": "Social Media Posts Design"
+  },
+  {
+    "id": "magazine-design-indesign",
+    "slug": "magazine-design-adobe-indesign",
+    "category": "sideQuests",
+    "title": "Magazine Design | Adobe InDesign",
+    "company": "AT GFX",
+    "tags": [
+      "MAGAZINE DESIGN",
+      "ADOBE INDESIGN",
+      "FIGMA",
+      "ART DIRECTION",
+      "PRINT DESIGN"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767292180/p1_vomkzy.png",
+    "videoUrl": "https://res.cloudinary.com/dumon96kf/video/upload/v1767291734/p1_fuze5a.mp4",
+    "websiteUrl": "https://www.behance.net/gallery/171929883/MAGAZINE-DESIGN-ADOBE-INDESIGN",
+    "ctaText": "Behance Project",
+    "badgeText": "Prints Design"
+  },
+  {
+    "id": "3d-character-head-modeling",
+    "slug": "3d-character-head-modeling-blender-3d",
+    "category": "sideQuests",
+    "title": "3D Character Head Modeling | Blender 3D",
+    "company": "Ashutosh Gupta",
+    "tags": [
+      "3D MODELING",
+      "BLENDER 3D",
+      "CHARACTER DESIGN",
+      "LOW POLY",
+      "DIGITAL ART"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767292181/p4_y51ecy.png",
+    "videoUrl": "https://res.cloudinary.com/dumon96kf/video/upload/v1767291743/p4_fwubwp.mp4",
+    "websiteUrl": "https://www.behance.net/gallery/174866475/3D-CHARACTER-HEAD-MODELING-BLENDER-3D",
+    "ctaText": "Behance Project",
+    "badgeText": "Blender 3d Modeling"
+  },
+  {
+    "id": "3d-glass-bottle-model",
+    "slug": "3d-glass-bottle-model-design",
+    "category": "sideQuests",
+    "title": "3d GLASS BOTTLE MODEL DESIGN | ADOBE DIMINSIONS",
+    "company": "AT GFX",
+    "tags": [
+      "3D MODELING",
+      "ADOBE DIMENSION",
+      "ILLUSTRATOR",
+      "FIGMA",
+      "VISUALIZATION"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767292178/p5_ied3nw.png",
+    "videoUrl": "https://res.cloudinary.com/dumon96kf/video/upload/v1767291782/p5_lkacjw.mp4",
+    "websiteUrl": "https://www.behance.net/gallery/171928137/3d-GLASS-BOTTLE-MODEL-DESIGN-ADOBE-DIMINSIONS",
+    "ctaText": "Behance Project",
+    "badgeText": "Illustrator & Dimensions 3D GEN"
+  },
+  {
+    "id": "e-commerce-shoes-landing-page",
+    "slug": "e-commerce-shoes-landing-page",
+    "category": "sideQuests",
+    "title": "E-commerce Shoes Landing Page | Modern AI Inspired",
+    "company": "Personal Project / Concept Design",
+    "tags": [
+      "UI/UX",
+      "WEB DESIGN",
+      "FIGMA",
+      "AI"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767514834/p10_bnxqb8.png",
+    "websiteUrl": "https://www.behance.net/gallery/174869955/E-commerce-Shoes-Landing-Page-Modern-AI-Inspired",
+    "ctaText": "Behance Project",
+    "badgeText": "UI Concept Design"
+  },
+  {
+    "id": "glady-ecommerce",
+    "slug": "e-commerce-website-design",
+    "category": "sideQuests",
+    "title": "E-commerce Website Design (Glady UI Kit)",
+    "company": "Glady",
+    "tags": [
+      "UI/UX",
+      "WEB DESIGN",
+      "ECOMMERCE",
+      "FIGMA"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767514304/p9_osj3jm.png",
+    "websiteUrl": "https://www.behance.net/gallery/152245045/E-commerce-website-design",
+    "ctaText": "Behance Project",
+    "badgeText": "E-commerce UI/UX Design"
+  },
+  {
+    "id": "3d-car-animated-landing-page-design",
+    "slug": "3d-car-animated-landing-page",
+    "category": "sideQuests",
+    "title": "3D CAR Animated Landing Page Design",
+    "company": "Ashutosh Gupta",
+    "tags": [
+      "UI/UX",
+      "WEB DESIGN",
+      "FIGMA",
+      "SPLINE",
+      "3D"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767292179/p3_z7fld1.png",
+    "videoUrl": "https://res.cloudinary.com/dumon96kf/video/upload/v1767291705/p3_x9trul.mp4",
+    "websiteUrl": "https://www.behance.net/gallery/175133101/3D-CAR-Animated-Landing-Page-Design-Figma-Spline",
+    "ctaText": "Behance Project",
+    "badgeText": "Spline 3D Web"
+  },
+  {
+    "id": "ochi-landing",
+    "slug": "ochi-landing-page",
+    "category": "initiatives",
+    "title": "Ochi Landing Page",
+    "company": "Creative Tech Agency",
+    "tags": [
+      "WEB DEVELOPMENT",
+      "GSAP",
+      "WEBGL"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767981606/achi_d8q0a6.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780041067/ScrollCapture2026-05-22at14.47.16-ezgif.com-video-to-gif-converter_1_mxjuxc.gif",
+    "websiteUrl": "https://ochi-website-clone-gsap.vercel.app/"
+  },
+  {
+    "id": "furniture-tm",
+    "slug": "furniture-tm-fine-furnishings",
+    "category": "initiatives",
+    "title": "Furniture TM | Fine Furnishings",
+    "company": "Furniture TM",
+    "tags": [
+      "FURNITURE",
+      "MODERN LIVING",
+      "E-COMMERCE"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1768251709/fine-furnitures_jwszyy.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780041131/ScrollCapture2026-05-22at14.24.23-ezgif.com-video-to-gif-converter_giqaix.gif",
+    "websiteUrl": "https://fine-furniture-s.vercel.app/"
+  },
+  {
+    "id": "sundown-studio",
+    "slug": "sundown-studio-clone",
+    "category": "initiatives",
+    "title": "Sundown Studio",
+    "company": "Sundown Studio",
+    "tags": [
+      "EXPERIENTIAL",
+      "ENVIRONMENT",
+      "DIGITAL CONTENT"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767860101/sundown_qubyho.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780041122/39bed74a-ea6e-462b-82b6-86fb4758efbe-ezgif.com-video-to-gif-converter_1_u2vjgu.gif",
+    "websiteUrl": "https://sundown-studio-website-gsap-1.vercel.app/"
+  },
+  {
+    "id": "rayban-redesign",
+    "slug": "rayban-redesign",
+    "category": "initiatives",
+    "title": "Ray-Ban | Redesign",
+    "company": "Ray-Ban",
+    "tags": [
+      "WEB DEVELOPMENT",
+      "GSAP",
+      "INTERACTIVE DESIGN"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767860104/RAY-ben_vfaabu.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780043817/screen-captureonline-video-cutter.com-ezgif.com-optimize_1_dw1zul.gif",
+    "websiteUrl": "https://ashu-gfx.github.io/RAY-BAN-REDESIGN-main/"
+  },
+  {
+    "id": "duo-studio-portfolio",
+    "slug": "duo-studio",
+    "category": "initiatives",
+    "title": "DUO - Studio",
+    "company": "JSM STUDIO",
+    "tags": [
+      "STRATEGY",
+      "IDENTITY",
+      "EXPERIENCE"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767860099/DUO_w20gpa.png",
+    "websiteUrl": "https://ashu-gfx.github.io/PROJECT-3-DUO-main/"
+  },
+  {
+    "id": "rejouice-agency",
+    "slug": "rejouice-digital-brand-accelerator",
+    "category": "initiatives",
+    "title": "REJOUICE® Website",
+    "company": "REJOUICE®",
+    "tags": [
+      "WEB DEVELOPMENT",
+      "GSAP",
+      "MOTION DESIGN"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767860102/rejouice_vjynfl.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780043353/ScrollCapture2026-05-22at15.28.52-ezgif.com-optimize_kxxoqi.gif",
+    "websiteUrl": "https://rejoice-website-clone-gsap.vercel.app/"
+  },
+  {
+    "id": "calm-agency",
+    "slug": "calm-creative-agency",
+    "category": "initiatives",
+    "title": "Calm Creative Agency",
+    "company": "Calm Themes",
+    "tags": [
+      "WEBFLOW DESIGN",
+      "APP DESIGN",
+      "NO-CODE DEVELOPMENT",
+      "APP DEVELOPMENT"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767883836/calm_1_efxdds.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780043775/ScrollCapture2026-05-22at14.59.52-ezgif.com-optimize_2_oezamu.gif",
+    "websiteUrl": "https://20012511.github.io/calm/"
+  },
+  {
+    "id": "gta-vi-website",
+    "slug": "gta-vi-coming-2026",
+    "category": "initiatives",
+    "title": "Grand Theft Auto VI",
+    "company": "Rockstar Games",
+    "tags": [
+      "TRAILER 1",
+      "VICE CITY",
+      "COMING 2026"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767981608/gta_tpg6td.png",
+    "websiteUrl": "https://gta-6-final.vercel.app/"
+  },
+  {
+    "id": "zentry-metagame",
+    "slug": "zentry-metagame-layer",
+    "category": "initiatives",
+    "title": "Zentry - The Game of Games",
+    "company": "Zentry",
+    "tags": [
+      "WEB DEVELOPMENT",
+      "GSAP",
+      "WEBGL",
+      "WEB3",
+      "NFT"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767981608/gaming_gbtjdp.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780043368/ScrollCapture2026-05-22at15.19.49-ezgif.com-optimize_y1uyqc.gif",
+    "websiteUrl": "https://gaming-website-awwwards.vercel.app/"
+  },
+  {
+    "id": "spylt-landing",
+    "slug": "spylt-landing-page",
+    "category": "initiatives",
+    "title": "SPYLT Landing Page",
+    "company": "SPYLT",
+    "tags": [
+      "WEB DEVELOPMENT",
+      "GSAP",
+      "VITE + REACT"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767981607/spylt_q2llb6.png",
+    "websiteUrl": "https://juice-can-animation-gsap.vercel.app/"
+  },
+  {
+    "id": "obys-agency",
+    "slug": "obys-agency-website",
+    "category": "initiatives",
+    "title": "Obys Agency Website",
+    "company": "Obys Agency",
+    "tags": [
+      "Website design",
+      "Development"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767983847/obys_cykl4g.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780041031/ScrollCapture2026-05-22at15.27.34-ezgif.com-video-to-gif-converter_p61fxx.gif",
+    "websiteUrl": "https://obys-agency-website-ebon.vercel.app/"
+  },
+  {
+    "id": "makepill-digital",
+    "slug": "makepill-digital-products",
+    "category": "initiatives",
+    "title": "Makepill Digital Products",
+    "company": "Makepill",
+    "tags": [
+      "UI/UX DESIGN",
+      "BRANDING",
+      "MOTION",
+      "DIGITAL PRODUCTS"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767984772/makepill_lze1dp.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780040995/ScrollCapture2026-05-22at15.31.08-ezgif.com-video-to-gif-converter_ejrk4j.gif",
+    "websiteUrl": "https://makepill-website-theta.vercel.app/"
+  },
+  {
+    "id": "finan-gfx",
+    "slug": "finan-gfx-financial-services",
+    "category": "initiatives",
+    "title": "Finan-Gfx - Financial Services Website",
+    "company": "Finan-Gfx",
+    "tags": [
+      "WEB DEVELOPMENT",
+      "FINANCIAL SERVICES",
+      "WEB DESIGN"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767883639/Finan-gfx_1_h0upjr.png",
+    "websiteUrl": "https://20012511.github.io/Finan-Gfx/"
+  },
+  {
+    "id": "bricknet-main",
+    "slug": "bricknet-construction",
+    "category": "initiatives",
+    "title": "Building Your Vision from the Ground Up",
+    "company": "Bricknet",
+    "tags": [
+      "GENERAL CONTRACTING",
+      "RESIDENTIAL",
+      "COMMERCIAL"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1767890713/Brick_yynv7y.png",
+    "gifUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1780040745/ScrollCapture2026-05-22at14.56.04-ezgif.com-video-to-gif-converter_f3mho7.gif",
+    "websiteUrl": "https://20012511.github.io/brick/"
+  },
+  {
+    "id": "carz-rental",
+    "slug": "carz-rent-service",
+    "category": "initiatives",
+    "title": "Carz - Car Rent Website",
+    "company": "Carz Rental Systems",
+    "tags": [
+      "CAR RESERVATION",
+      "VEHICLE RENTAL",
+      "FLEET MANAGEMENT"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1768251831/carz_gjldbs.png",
+    "websiteUrl": "https://20012511.github.io/Carz/"
+  },
+  {
+    "id": "automec-detailing",
+    "slug": "automec-car-detailing",
+    "category": "initiatives",
+    "title": "AutoMec - Car Detailing, Shop & Repair",
+    "company": "AutoMec",
+    "tags": [
+      "CAR DETAILING",
+      "CERAMIC COATING",
+      "PAINT CORRECTION",
+      "INTERIOR CLEANING"
+    ],
+    "imageUrl": "https://res.cloudinary.com/dumon96kf/image/upload/v1768251957/automec_bzdpq9.png",
+    "websiteUrl": "https://20012511.github.io/automec/"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Canvas Gallery",
+  "description": "An interactive infinite editorial portfolio gallery with momentum panning, GSAP hop-eased zoom transitions, SplitType typography, and live visual controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
